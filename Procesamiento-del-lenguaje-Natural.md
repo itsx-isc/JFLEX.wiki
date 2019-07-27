@@ -2,3 +2,4 @@ Paginas de consulta de proyecyos relacionados con el procesamiento del lenguaje 
 
 https://www.journals.elsevier.com/computer-speech-and-language/
 
+https://www.ampln.org/pmwiki.php?n=Main.RevistasJCR
