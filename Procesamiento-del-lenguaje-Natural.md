@@ -1,0 +1,4 @@
+Paginas de consulta de proyecyos relacionados con el procesamiento del lenguaje natural
+
+https://www.journals.elsevier.com/computer-speech-and-language/
+
